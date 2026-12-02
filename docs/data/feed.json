@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "id": "7015dc4031b0",
+   "date": "2026-12-02",
+   "ticker": "MRK",
+   "type": "trial",
+   "severity": "info",
+   "title": "MRK : essai NCT02293980 statut inconnu",
+   "detail": "Phase 1 · A Phase 1, Dose-Escalation Trial of PT2385 Tablets In Patients With Advanced Clear Cell Renal Cell Carcinoma (MK-3795-001) (avant : en cours, recrutement terminé).",
+   "url": "https://clinicaltrials.gov/study/NCT02293980",
+   "values": {
+    "nct": "NCT02293980",
+    "kind": "status"
+   }
+  },
+  {
    "id": "c9d19289b0ba",
    "date": "2026-11-25",
    "ticker": "MRK",
@@ -77,5 +91,5 @@
    }
   }
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }
