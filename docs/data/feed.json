@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "id": "4e87d0f8bb5b",
+   "date": "2026-12-03",
+   "ticker": "VEEV",
+   "type": "filing",
+   "ts": "2026-12-04T02:05:19Z",
+   "title": "VEEV a publié son communiqué de résultats (8-K 2.02)",
+   "detail": "Période close le 2026-12-03.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261203.htm",
+   "values": {
+    "form": "8-K",
+    "accession": "0001393052-26-000046"
+   }
+  },
+  {
    "id": "7015dc4031b0",
    "date": "2026-12-02",
    "ticker": "MRK",
