@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "id": "bf1835823392",
+   "date": "2026-12-09",
+   "ticker": "MRK",
+   "type": "trial",
+   "severity": "info",
+   "title": "MRK : résultats publiés sur ClinicalTrials.gov (NCT07132983)",
+   "detail": "Phase 2 · A Trial to Evaluate Single Inhaled Doses of Ensifentrine-Glycopyrrolate Fixed Dose Combination, Ensifentrine, and Glycopyrrolate in Participants With Chronic Obstructive Pulmonary Disease (MK-5884A-030).",
+   "url": "https://clinicaltrials.gov/study/NCT07132983",
+   "values": {
+    "nct": "NCT07132983",
+    "kind": "results"
+   }
+  },
+  {
    "id": "1fa9cb558cc7",
    "date": "2026-12-04",
    "ticker": "VEEV",
@@ -119,5 +133,5 @@
    }
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }
