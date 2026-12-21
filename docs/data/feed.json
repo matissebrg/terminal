@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "id": "63cb62ff8b74",
+   "date": "2026-12-21",
+   "ticker": "MRK",
+   "type": "trial",
+   "severity": "info",
+   "title": "MRK : fin principale de NCT03162536 avancée (2027-09-17 → 2027-01-07)",
+   "detail": "Phase 1/Phase 2 · A Study of Nemtabrutinib (MK-1026) in Participants With Relapsed or Refractory Hematologic Malignancies (ARQ 531-101/MK-1026-001).",
+   "url": "https://clinicaltrials.gov/study/NCT03162536",
+   "values": {
+    "nct": "NCT03162536",
+    "kind": "date"
+   }
+  },
+  {
    "id": "bf1835823392",
    "date": "2026-12-09",
    "ticker": "MRK",
@@ -133,5 +147,5 @@
    }
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-21"
 }
