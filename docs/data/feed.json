@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "id": "830f22405f46",
+   "date": "2026-12-28",
+   "ticker": "MRK",
+   "type": "trial",
+   "severity": "info",
+   "title": "MRK : essai NCT02974738 terminé",
+   "detail": "Phase 1 · A Trial of Belzutifan (PT2977, MK-6482) Tablets In Patients With Advanced Solid Tumors (MK-6482-001) (avant : en cours, recrutement terminé).",
+   "url": "https://clinicaltrials.gov/study/NCT02974738",
+   "values": {
+    "nct": "NCT02974738",
+    "kind": "status"
+   }
+  },
+  {
    "id": "63cb62ff8b74",
    "date": "2026-12-21",
    "ticker": "MRK",
@@ -147,5 +161,5 @@
    }
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-28"
 }
